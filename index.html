@@ -16,9 +16,11 @@
                     type="text"
                     id="task-input"
                     placeholder="Add a task..."
+                    data-type="task"
                     required
                 >
-                <button type="submit" id="task-button"">Add</button>
+                <button data-action="add" type="button" id="task-button"">Add</button>
+                <button data-action="remove" type="button" id="task-button"">remove</button>
             </form>
             
             <h2>Task List</h2>
