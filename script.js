@@ -3,7 +3,7 @@ const buttons = document.querySelectorAll('button')
 const ulTaskList = document.getElementById("task-list")
 
 let state = []
-
+let i
 function addMemory (){
     const inputData = inputC.value
     return state.push(inputData)
@@ -11,22 +11,24 @@ function addMemory (){
 function cleanInput () {
     inputC.value = ''
 }
+function cleanRender() {
+    ulTaskList.textContent = ''
+}
 
 function remove () {
-    console.log(state)
+    state.pop()
 }
+
+
 function render() {
-    
-    if (state.length == 0) {
-        alert('Insira uma task')
-    } else {
-        let newState = state.pop()
+    cleanRender()
+
+    for(i = 0; i < state.length; i++) {
         const li = document.createElement('li')
-        li.textContent = newState
+        li.textContent = state[i]
         ulTaskList.append(li)
     }
     
-
     cleanInput()
 }
 
@@ -34,13 +36,17 @@ function render() {
 buttons.forEach(button => {
     button.addEventListener('click', (btn) => {
     let btn1 = btn.currentTarget
+    
+    //if(state == '') {
+//alert('Write a valid task')
+    //}
 
-    if(button.dataset.action === 'add') {
+    if(btn1.dataset.action === 'add') {
         addMemory()
         render()
     }
 
-    if(button.dataset.action === 'remove') {
+    if(btn1.dataset.action === 'remove') {
         render(remove())
     }
     
