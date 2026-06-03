@@ -1,61 +1,101 @@
-# 📝 Simple Task List (Vanilla JS)
+# Project-ToDo_List
 
-A simple task list application built with **Vanilla JavaScript**, focusing on DOM manipulation, array-based state management, and event-driven interactions.
+Lista de tarefas simples desenvolvida com HTML, CSS e JavaScript.
 
-## Features
+O objetivo deste projeto foi praticar fundamentos de JavaScript no navegador, com foco em manipulação do DOM, eventos, controle de estado com array e renderização dinâmica da interface.
 
-* Add tasks dynamically
-* Remove tasks from the list
-* Dynamic rendering based on application state
-* Input cleaning after task creation
-* Button interactions using data attributes
+## Tecnologias
 
-## Concepts Applied
-
-* Array-based state management
-* DOM manipulation
-* Event handling
-* Conditional logic
-* Dynamic rendering
-* Array methods (`push`, `pop`)
-* Data attributes (`dataset`)
-* Separation of concerns
-
-## Tech Stack
+### Front-end
 
 * HTML
 * CSS
-* JavaScript (ES6+)
+* JavaScript
 
-## Application Structure
+### Ferramentas
 
-The application uses an array as the main state container to store tasks dynamically.
+* Git
+* GitHub
+* VS Code
 
-Rendering is updated every time the application state changes.
+## Funcionalidades
 
-## How to Run
+* Adicionar tarefas
+* Remover tarefas da lista
+* Renderizar tarefas dinamicamente na tela
+* Limpar o campo de input após criar uma tarefa
+* Manipular botões usando atributos de dados
+* Atualizar a interface com base no estado da aplicação
 
-1. Clone the repository
-2. Open `index.html` in your browser
+## Estrutura do projeto
 
-## 📌 Notes
+```txt
+Project-ToDo_List/
+├── index.html
+├── script.js
+├── style.css
+└── README.md
+```
 
-This project was built as a learning exercise to practice JavaScript fundamentals, DOM manipulation, and dynamic rendering before moving to more advanced frontend concepts.
+## Como funciona
 
----
+A aplicação utiliza um array como estado principal para armazenar as tarefas.
 
-## 📷 Preview
+Quando o usuário adiciona uma nova tarefa, o valor do input é capturado, inserido no array e a lista é renderizada novamente na tela.
 
-//////
+O fluxo principal da aplicação é:
 
----
+```txt
+Usuário digita uma tarefa
+→ clica no botão de adicionar
+→ o JavaScript captura o valor do input
+→ a tarefa é adicionada ao array
+→ a lista é renderizada novamente
+→ a interface é atualizada
+```
 
-## Future Improvements
+A remoção de tarefas é feita por meio de eventos nos botões da interface, utilizando atributos de dados para identificar qual item deve ser removido.
 
-* Task validation
-* Individual task removal
-* LocalStorage persistence
-* Edit task functionality
-* Filter tasks by status
-* Refactor into modules
-* Migration to React
+## Como rodar localmente
+
+### Pré-requisitos
+
+* Git
+* Navegador instalado
+
+### Clonar o repositório
+
+```bash
+git clone https://github.com/Pyrad-Time/Project-ToDo_List.git
+cd Project-ToDo_List
+```
+
+### Abrir o projeto
+
+Abra o arquivo `index.html` diretamente no navegador.
+
+Também é possível usar a extensão **Live Server** no VS Code para executar o projeto localmente.
+
+## Aprendizados
+
+Durante o desenvolvimento deste projeto, pratiquei:
+
+* Manipulação do DOM
+* Captura de eventos
+* Uso de arrays como estado da aplicação
+* Renderização dinâmica
+* Uso de funções para separar responsabilidades
+* Uso de atributos `data-*`
+* Métodos de array
+* Limpeza de input após envio
+* Organização básica de um projeto front-end
+
+## Status
+
+MVP finalizado.
+
+O projeto permite adicionar, listar e remover tarefas utilizando JavaScript puro e manipulação direta do DOM.
+
+## Autor
+
+Desenvolvido por Marcos Vinicius de Azevedo.
